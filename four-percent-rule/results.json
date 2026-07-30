@@ -1,0 +1,83 @@
+{
+  "months_of_history": 1844,
+  "period": "1871.00 to 2024.58",
+  "seed": 20260730,
+  "portfolios": {
+    "100% stocks": {
+      "historical_windows": 1485,
+      "historical_failures": 31,
+      "historical_failure_rate": 0.020875420875420877,
+      "mc_iid_failure_rate": 0.0404,
+      "mc_block_failure_rate": 0.1053,
+      "failing_start_years": [
+        1929,
+        1930,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969
+      ],
+      "median_final_balance_historical": 3.1152329869397177,
+      "worst_final_balance_historical": 0.0,
+      "mc_block_percentiles": {
+        "5": 0.0,
+        "25": 0.9939443314163555,
+        "50": 3.309837718538924,
+        "75": 8.087196901290055,
+        "95": 23.889729388962863
+      }
+    },
+    "60/40": {
+      "historical_windows": 1485,
+      "historical_failures": 58,
+      "historical_failure_rate": 0.039057239057239054,
+      "mc_iid_failure_rate": 0.0253,
+      "mc_block_failure_rate": 0.0819,
+      "failing_start_years": [
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969
+      ],
+      "median_final_balance_historical": 1.2149921731664015,
+      "worst_final_balance_historical": 0.0,
+      "mc_block_percentiles": {
+        "5": 0.0,
+        "25": 0.7002284459107109,
+        "50": 1.8140275363945237,
+        "75": 3.5610728038601893,
+        "95": 8.136409047678958
+      }
+    },
+    "50/50": {
+      "historical_windows": 1485,
+      "historical_failures": 80,
+      "historical_failure_rate": 0.05387205387205387,
+      "mc_iid_failure_rate": 0.0239,
+      "mc_block_failure_rate": 0.0778,
+      "failing_start_years": [
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969
+      ],
+      "median_final_balance_historical": 0.9150116616981241,
+      "worst_final_balance_historical": 0.0,
+      "mc_block_percentiles": {
+        "5": 0.0,
+        "25": 0.5722320275577228,
+        "50": 1.4306891989442594,
+        "75": 2.814678759605939,
+        "95": 6.038539522029662
+      }
+    }
+  }
+}
