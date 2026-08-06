@@ -14,7 +14,8 @@ the repository working as intended.
 
 | Folder | Video | What it measures |
 |---|---|---|
-| [`four-percent-rule/`](four-percent-rule/) | *The 4% Rule Didn't Break in 1929. It Broke in 1965.* | Whether the 4% retirement rule survives 150+ years of real market history |
+| [`four-percent-rule/`](four-percent-rule/) | *The 4% Rule Didn't Break in 1929. It Broke in 1964.* | Whether the 4% retirement rule survives 150+ years of real market history |
+| [`flexible-rule/`](flexible-rule/) | *Flexible Spending Fixes the 4% Rule. It Costs 20 of Your 30 Years.* | What three flexible withdrawal rules actually pay the retiree, not just whether they fail |
 
 ---
 
@@ -37,6 +38,11 @@ updated, and you should always pull the current version.
 cd four-percent-rule
 python simulate.py ie_data.xls     # prints the table, writes results.json
 python charts.py                   # renders the charts used in the video
+```
+
+```bash
+cd flexible-rule
+python simulate_flexible.py ie_data.xls   # prints three tables, writes results.json
 ```
 
 `charts.py` needs Chrome installed — it renders HTML to PNG rather than pulling in
@@ -64,6 +70,35 @@ Everything runs in real (inflation-adjusted) terms.
 
 ---
 
+## The method — video 2, in short
+
+Same data, same 60/40 portfolio, same 1,485 real 30-year retirements. The only
+thing that changes is the withdrawal rule, and one thing gets added: the script
+records **how much the retiree actually got to spend**, not only whether the
+money lasted.
+
+Four rules:
+
+1. **Fixed** — 4% of the starting balance, inflation-adjusted. The rule from
+   video 1.
+2. **Skip the raise** — same, but skip the inflation adjustment after a down
+   year. Bengen's own suggestion.
+3. **Guardrails** — simplified Guyton-Klinger. Withdrawal above 4.8% of the
+   current balance → cut 10%. Below 3.2% → raise 10%.
+4. **Pure percentage** — 4% of the current balance every year. Cannot fail by
+   construction, which is exactly why it is in here.
+
+Three numbers per retirement: total real income across 30 years as a multiple of
+the plan, the worst single year, and the count of years spent below 80% of plan.
+
+**The finding:** all three flexible rules take the failure rate to zero, and on
+average they pay *more* than the fixed rule. But the 1964-69 cohort — the
+retirements the advice exists for — took a median 0.68× of plan under
+guardrails, and the January 1965 retirement spent 20 of its 30 years below 80%
+of plan. The shortfall did not disappear. It was rescheduled.
+
+---
+
 ## Caveats I want to be upfront about
 
 **Bond returns are approximated.** I model a 10-year bond as coupon income plus a
@@ -77,6 +112,14 @@ defensible. Anyone quoting a single number without telling you how they resample
 is showing you a decision dressed as a measurement — including me, which is why
 all three are printed.
 
+**"Skip the raise" is modelled, not literal** (video 2). Freezing a nominal
+payment for a year is approximated as a 3% real haircut. It is one line in
+`simulate_flexible.py` — if you think that is wrong, change it and tell me what
+you get.
+
+**The 1,485 windows overlap**, so they are not independent samples. That is a
+real limitation of every study using this method, including this one.
+
 **Past returns are not a forecast.** 150 years of US market history is one
 sequence from one country that happened to win. That is a real limitation of this
 entire genre of analysis, not just of this repository.
@@ -85,8 +128,9 @@ entire genre of analysis, not just of this repository.
 
 ## About the channel
 
-Ten Thousand Runs uses an **AI-generated presenter** — the voice and face are
-synthetic. The analysis, the code and the data are not.
+Ten Thousand Runs uses an **AI-generated voice**. The narration is synthetic.
+The analysis, the code and the data are not. Nobody appears on camera — there is
+no presenter, synthetic or otherwise.
 
 Educational content only. Nothing here is investment advice.
 
