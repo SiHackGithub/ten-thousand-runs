@@ -1,0 +1,148 @@
+{
+  "months_of_history": 1844,
+  "period": "1871.00 to 2024.58",
+  "portfolio": "60/40",
+  "seed": 20260820,
+  "base_rate": 0.04,
+  "by_horizon": {
+    "30": {
+      "windows": 1485,
+      "failures": 58,
+      "failure_rate": 0.039057239057239054,
+      "start_years_that_failed": [
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969
+      ],
+      "earliest_break_year": 24
+    },
+    "40": {
+      "windows": 1365,
+      "failures": 146,
+      "failure_rate": 0.10695970695970695,
+      "start_years_that_failed": [
+        1901,
+        1902,
+        1905,
+        1906,
+        1911,
+        1929,
+        1936,
+        1937,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1971,
+        1972,
+        1973
+      ],
+      "earliest_break_year": 24
+    },
+    "45": {
+      "windows": 1305,
+      "failures": 206,
+      "failure_rate": 0.1578544061302682,
+      "start_years_that_failed": [
+        1899,
+        1901,
+        1902,
+        1905,
+        1906,
+        1907,
+        1909,
+        1910,
+        1911,
+        1912,
+        1929,
+        1936,
+        1937,
+        1956,
+        1959,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1971,
+        1972,
+        1973
+      ],
+      "earliest_break_year": 24
+    },
+    "50": {
+      "windows": 1245,
+      "failures": 261,
+      "failure_rate": 0.20963855421686747,
+      "start_years_that_failed": [
+        1899,
+        1901,
+        1902,
+        1903,
+        1904,
+        1905,
+        1906,
+        1907,
+        1908,
+        1909,
+        1910,
+        1911,
+        1912,
+        1929,
+        1930,
+        1936,
+        1937,
+        1956,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1971,
+        1972,
+        1973
+      ],
+      "earliest_break_year": 24
+    }
+  },
+  "equivalent_rate": {
+    "30": {
+      "same_risk_as_4pct_at_30y": 0.04,
+      "rate_that_never_failed": 0.0355,
+      "target_failure_rate": 0.039057239057239054
+    },
+    "40": {
+      "same_risk_as_4pct_at_30y": 0.036,
+      "rate_that_never_failed": 0.033,
+      "target_failure_rate": 0.039057239057239054
+    },
+    "45": {
+      "same_risk_as_4pct_at_30y": 0.035,
+      "rate_that_never_failed": 0.032,
+      "target_failure_rate": 0.039057239057239054
+    },
+    "50": {
+      "same_risk_as_4pct_at_30y": 0.034,
+      "rate_that_never_failed": 0.0315,
+      "target_failure_rate": 0.039057239057239054
+    }
+  }
+}
